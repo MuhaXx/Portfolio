@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Muhamed Kapo - Cybersecurity Architect</title>
+    <link rel="stylesheet" href="../stilovi/style.css">
+</head>
+
+<body>
+    <header>
+        <div class = "okvir-header">
+            <a href="../index.html" class = "logo"> Muhamed Kapo </a>
+            <nav aria-label = "Glavna navigacija">
+                <ul>
+                    <li><a href="../index.html"> Početna </a></li>
+                    <li><a href="projekti.html"> Projekti</a></li>
+                    <li><a href="blog.html" class="aktivna" aria-current="page" > Blog </a></li>
+                    <li><a href="kontakt.html"> Kontakt </a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="uvod-stranice">
+            <h1>Stručni blog i analize prijetnji</h1>
+            <p>Zapisi o modernoj kriptografiji, zaštiti cloud sistema i lekcijama iz sigurnosnih revizija.</p>
+        </section>
+
+        <section class="blog-objave" aria-label="Lista blog objava">
+            <article class="blog-clanak">
+                <h2>Zašto post-kvantna kriptografija više nije opcija nego obaveza</h2>
+                <p class="datum-objave">Objavljeno: <time datetime="2036-11-12">12. novembar 2036.</time></p>
+                <p>
+                    Sa razvojem stabilnih kvantnih procesora u posljednje tri godine, klasični algoritmi javnog 
+                    ključa poput RSA-2048 postali su ranjivi na napade tipa "presretni danas, dešifruj sutra". 
+                    Organizacije koje čuvaju osjetljive zdravstvene i finansijske podatke moraju hitno preći na 
+                    NIST standardizovane post-kvantne algoritme.
+                </p>
+                <p>
+                    U praksi se najboljim pokazao hibridni pristup: kombinovanje klasičnog eliptičkog potpisa 
+                    sa novim lattice-based algoritmima osigurava kompatibilnost sa starijim sistemima, a istovremeno 
+                    štiti podatke od budućih kriptografskih proboja.
+                </p>
+            </article>
+
+            <article class="blog-clanak">
+                <h2>Zero-Trust u praksi: Najčešće greške prilikom implementacije</h2>
+                <p class="datum-objave">Objavljeno: <time datetime="2036-08-24">24. august 2036.</time></p>
+                <p>
+                    Mnoge kompanije smatraju da su uvele Zero-Trust arhitekturu samim tim što su zamijenile stari VPN 
+                    modernijim sistemom za autentifikaciju. Međutim, bez mikro-segmentacije interne mreže i stalne 
+                    provjere konteksta uređaja, napadač koji kompromituje jedan nalog i dalje se može slobodno kretati 
+                    kroz interne servere.
+                </p>
+                <p>
+                    Pravi Zero-Trust počinje principom najmanjih privilegija i kontinuiranom telemetrijom: svaki zahtjev 
+                    ka bazi podataka ili API-ju mora biti pojedinačno autentifikovan, autorizovan i kriptovan, bez 
+                    obzira na to dolazi li izvan firme ili iz same serverske sale.
+                </p>
+            </article>
+
+            <article class="blog-clanak">
+                <h2>Kako autonomni AI agenti mijenjaju penetracijsko testiranje</h2>
+                <p class="datum-objave">Objavljeno: <time datetime="2036-04-09">9. april 2036.</time></p>
+                <p>
+                    Prije deset godina automatizovani skeneri ranjivosti pronalazili su samo površne propuste, dok je 
+                    za logičke greške u aplikacijama bio potreban višesedmični ručni rad. Danas specijalizovani AI 
+                    modeli mogu samostalno analizirati izvorni kod, mapirati poslovnu logiku i kreirati ciljane testne 
+                    scenarije u roku od nekoliko sati.
+                </p>
+                <p>
+                    Ipak, ljudska ekspertiza ostaje nezamjenjiva u procjeni stvarnog poslovnog rizika i razumijevanju 
+                    šireg konteksta sistema. Najbolji rezultati postižu se kada sigurnosni inženjeri koriste AI kao 
+                    alat za ubrzanje rutinske analize, a svoje vrijeme usmjere na složene arhitektonske propuste.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div class="okvir-footer">
+            <p>&copy; 2036. Muhamed Kapo - Cybersecurity Portfolio. Sva prava zadržana.</p>
+            <ul>
+                <li><a href="../index.html">Početna</a></li>
+                <li><a href="projekti.html">Projekti</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+            <p class="izvori-slika">Izvori slika: Vlastite fotografije i besplatni resursi (Unsplash / Pexels).</p>
+        </div>
+    </footer>
+</body>
+</html>

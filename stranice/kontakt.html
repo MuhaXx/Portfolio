@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Muhamed Kapo - Cybersecurity Architect</title>
+    <link rel="stylesheet" href="../stilovi/style.css">
+</head>
+
+<body>
+    <header>
+        <div class = "okvir-header">
+            <a href="../index.html" class = "logo"> Muhamed Kapo </a>
+            <nav aria-label = "Glavna navigacija">
+                <ul>
+                    <li><a href="../index.html" > Početna </a></li>
+                    <li><a href="projekti.html" > Projekti</a></li>
+                    <li><a href="blog.html"> Blog </a></li>
+                    <li><a href="kontakt.html" class="aktivna" aria-current="page"> Kontakt </a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="uvod-stranice">
+            <h1>Kontakt i zakazivanje sigurnosnih konsultacija</h1>
+            <p>Pošaljite upit za penetracijsko testiranje, reviziju arhitekture ili saradnju na projektima.</p>
+        </section>
+
+        <section class="kontakt-sekcija">
+            <h2>Pošaljite poruku</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Osnovni podaci</legend>
+
+                    <label for="ime">Ime i prezime:</label>
+                    <input type="text" id="ime" name="ime" placeholder="Npr. Amir Hadžić" required>
+
+                    <label for="email">Poslovni e-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="ime@kompanija.ba" required>
+
+                    <label for="telefon">Kontakt telefon (format: +387 61 123 456):</label>
+                    <input type="tel" id="telefon" name="telefon" pattern="\+?[0-9\s\-]{8,18}" placeholder="+387 61 123 456">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Detalji sigurnosnog upita</legend>
+
+                    <label for="usluga">Vrsta angažmana:</label>
+                    <select id="usluga" name="usluga">
+                        <option value="pentest">Penetracijsko testiranje (Pentest)</option>
+                        <option value="cloud">Zero-Trust Cloud Arhitektura</option>
+                        <option value="revizija">Sigurnosna revizija koda</option>
+                        <option value="predavanje">Gostujuće predavanje / Mentorstvo</option>
+                    </select>
+
+                    <label for="serveri">Procijenjeni broj servera ili aplikacija (1–500):</label>
+                    <input type="number" id="serveri" name="serveri" min="1" max="500" value="10">
+
+                    <label for="poruka">Opis infrastrukture i zahtjeva:</label>
+                    <textarea id="poruka" name="poruka" rows="5" placeholder="Ukratko opišite sistem koji želite testirati ili zaštititi..." required></textarea>
+                </fieldset>
+
+                <button type="submit">Pošalji upit</button>
+            </form>
+        </section>
+
+        <section class="lokacija-sekcija">
+            <h2>Lokacija ureda (Sarajevo)</h2>
+            <p>Konsultacije uživo održavam u tehnološkom centru u Sarajevu, uz prethodnu najavu.</p>
+            <iframe 
+                src="https://www.openstreetmap.org/export/embed.html?bbox=18.3930%2C43.8520%2C18.4040%2C43.8580&amp;layer=mapnik&amp;marker=43.8550%2C18.3985" 
+                title="Mapa lokacije u Sarajevu"
+                loading="lazy">
+            </iframe>
+        </section>
+    </main>
+
+
+    <footer>
+        <div class="okvir-footer">
+            <p>&copy; 2036. Muhamed Kapo - Cybersecurity Portfolio. Sva prava zadržana.</p>
+            <ul>
+                <li><a href="../index.html">Početna</a></li>
+                <li><a href="projekti.html">Projekti</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+            <p class="izvori-slika">Izvori slika: Vlastite fotografije i besplatni resursi (Unsplash / Pexels).</p>
+        </div>
+    </footer>
+</body>
+</html>
