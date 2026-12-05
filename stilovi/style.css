@@ -178,6 +178,38 @@ h2 {
     color: var(--boja-teksta-sekundarna);
 }
 
+@media (max-width: 480px) {
+    .uvod,
+    .uvod-stranice,
+    .predstavljanje,
+    .raspored,
+    .kontakt-sekcija,
+    .lokacija-sekcija,
+    .blog-clanak {
+        padding: 1.25rem;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    th,
+    td {
+        padding: 0.5rem 0.4rem;
+        font-size: 0.875rem;
+    }
+
+    .predstavljanje img {
+        width: 100%;
+        max-width: 220px;
+        height: auto;
+    }
+}
+
 /* 
 --------------------------------------------------------
         KRAJ ZAJEDNICKIH STILOVA ZA SVE STRANICE 
@@ -208,6 +240,11 @@ h2 {
     margin-top: 1rem;
 }
 
+.okvir-tabele {
+    width: 100%;
+    overflow-x: auto;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -235,6 +272,10 @@ thead th {
 tbody th {
     background-color: var(--boja-akcenta-svijetla);
     color: var(--boja-akcenta-tamna);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--boja-reda-tabele);
 }
 
 /* 
@@ -281,6 +322,11 @@ tbody th {
     color: var(--boja-teksta-sekundarna);
 }
 
+.kartica-projekta.istaknuti-projekat {
+    border: 2px solid var(--boja-akcenta);
+    background-color: var(--boja-akcenta-svijetla);
+}
+
 /* 
 --------------------------------------------------------
         BLOG
@@ -309,6 +355,10 @@ tbody th {
 
 .blog-clanak p + p {
     margin-top: 1rem;
+}
+
+.blog-clanak:first-child {
+    border-left: 5px solid var(--boja-akcenta);
 }
 
 /* 
@@ -393,4 +443,8 @@ iframe {
     height: 320px;
     border: 1px solid var(--boja-ivice);
     border-radius: 8px;
+}
+
+fieldset > label {
+    color: var(--boja-teksta);
 }
