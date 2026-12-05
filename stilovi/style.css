@@ -236,3 +236,161 @@ tbody th {
     background-color: var(--boja-akcenta-svijetla);
     color: var(--boja-akcenta-tamna);
 }
+
+/* 
+--------------------------------------------------------
+        PROJEKTI
+--------------------------------------------------------
+*/
+
+.galerija{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.kartica-projekta{
+    background-color: var(--boja-povrsine);
+    border: 1px solid var(--boja-ivice);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction:  column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kartica-projekta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px var(--boja-sjene);
+}
+
+.kartica-projekta img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.kartica-projekta h2 {
+    font-size: 1.25rem;
+    padding: 1.25rem 1.25rem 0.5rem 1.25rem;
+    margin-bottom: 0;
+}
+
+.kartica-projekta p{
+    padding: 0 1.25rem 1.25rem 1.25rem;
+    color: var(--boja-teksta-sekundarna);
+}
+
+/* 
+--------------------------------------------------------
+        BLOG
+--------------------------------------------------------
+*/
+
+.blog-objave {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.blog-clanak {
+    background-color: var(--boja-povrsine);
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid var(--boja-ivice);
+}
+
+.datum-objave {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--boja-akcenta);
+    margin-bottom: 1rem;
+}
+
+.blog-clanak p + p {
+    margin-top: 1rem;
+}
+
+/* 
+--------------------------------------------------------
+        KONTAKT
+--------------------------------------------------------
+*/
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+fieldset {
+    border: 1px solid var(--boja-ivice);
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;   
+}
+
+legend {
+    font-weight: 700;
+    color: var(--boja-akcenta-tamna);
+    padding:  0 0.5rem;
+}
+
+label {
+    font-weight: 600;
+    margin-top: 0.35rem;
+}
+
+input, 
+select, 
+textarea {
+    width: 100%;
+    padding: 0.7rem 0.85rem;
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--boja-teksta);
+    background-color: var(--boja-pozadine);
+    border: 1px solid var(--boja-ivice);
+    border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+a:focus,
+button:focus {
+    outline: 3px solid var(--boja-fokusa);
+    outline-offset: 2px;
+}
+
+button[type="submit"] {
+    align-self: flex-start;
+    min-height: 2.75rem;
+    padding: 0.75rem 1.75rem;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--boja-bijela);
+    background-color: var(--boja-akcenta);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--boja-akcenta-tamna);
+}
+
+.lokacija-sekcija p {
+    margin-bottom: 1rem;
+}
+
+iframe {
+    width: 100%;
+    height: 320px;
+    border: 1px solid var(--boja-ivice);
+    border-radius: 8px;
+}
