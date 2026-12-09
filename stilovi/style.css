@@ -144,8 +144,9 @@ footer {
 }
 
 main {
-    max-width: 1140px;
     width: 90%;
+    max-width: 1140px;
+    min-width: 0;
     margin: 2rem auto;
     display: flex;
     flex-direction: column;
