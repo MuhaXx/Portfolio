@@ -1,0 +1,5 @@
+1. Dugme "Nazad na vrh" u podnožju svih stranica sa glatkim skrolovanjem (scroll-behavior: smooth).
+2. Sekcija sa često postavljanim pitanjima (FAQ) na stranici Kontakt napravljena pomoću HTML5 elemenata <details> i <summary>.
+3. Oznake korištenih tehnologija (tagovi) na dnu svake kartice projekta na stranici Projekti (.oznake-projekta).
+4. Istaknuti citat unutar prvog blog članka stilizovan pomoću semantičkog HTML elementa <blockquote>.
+5. Prilagođeni stilovi za printanje stranice (@media print) koji sakrivaju navigaciju, podnožje, formu i mapu prilikom štampanja.

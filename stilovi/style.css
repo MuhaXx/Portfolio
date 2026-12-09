@@ -16,10 +16,13 @@
     --boja-fokusa: #f59e0b;
     --boja-bijela: #ffffff;
     --boja-sjene: rgba(0, 0, 0, 0.08);
+    --boja-statusa-pozadina: #dcfce7;
+    --boja-statusa-tekst: #166534;
 }
 
 html {
     font-size: 16px;
+    scroll-behavior: smooth;
 }
 
 body {
@@ -447,4 +450,142 @@ iframe {
 
 fieldset > label {
     color: var(--boja-teksta);
+}
+
+/* 
+==========================================================================
+   DAN 4 - DODATAK 1: DUGME NAZAD NA VRH (GLATKO SKROLOVANJE)
+========================================================================== 
+*/
+
+.nazad-na-vrh {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.5rem 1.25rem;
+    background-color: var(--boja-akcenta-svijetla);
+    color: var(--boja-akcenta-tamna);
+    border: 1px solid var(--boja-akcenta);
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nazad-na-vrh:hover {
+    background-color: var(--boja-akcenta);
+    color: var(--boja-bijela);
+}
+
+/* 
+==========================================================================
+   DAN 4 - DODATAK 2: FAQ HARMONIKA (<details> i <summary>)
+============================================================================ 
+*/
+
+.faq-sekcija {
+    background-color: var(--boja-povrsine);
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid var(--boja-ivice);
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+details {
+    border: 1px solid var(--boja-ivice);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    background-color: var(--boja-pozadine);
+}
+
+summary {
+    font-weight: 600;
+    color: var(--boja-akcenta-tamna);
+    cursor: pointer;
+}
+
+details p {
+    margin-top: 0.75rem;
+    color: var(--boja-teksta-sekundarna);
+}
+
+/* 
+==========================================================================
+   DODATAK 3: OZNAKE TEHNOLOGIJA NA KARTICAMA PROJEKATA
+========================================================================== 
+*/
+
+.oznake-projekta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0 1.25rem 1.25rem 1.25rem;
+    margin-top: auto;
+}
+
+.oznake-projekta span {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    background-color: var(--boja-akcenta-svijetla);
+    color: var(--boja-akcenta-tamna);
+    border: 1px solid var(--boja-akcenta);
+}
+
+/* 
+==========================================================================
+   DAN 4 - DODATAK 4: ISTAKNUTI CITAT (<blockquote>) NA BLOGU
+========================================================================== 
+*/
+
+.istaknuti-citat {
+    margin-top: 1.25rem;
+    padding: 1rem 1.25rem;
+    background-color: var(--boja-akcenta-svijetla);
+    border-left: 4px solid var(--boja-akcenta);
+    border-radius: 0 8px 8px 0;
+    color: var(--boja-akcenta-tamna);
+    font-style: italic;
+    font-weight: 500;
+}
+
+/* +==========================================================================
+   DAN 4 - DODATAK 5: PRILAGOĐENI STILOVI ZA PRINTANJE (@media print)
+========================================================================== 
+*/
+
+@media print {
+    header,
+    footer,
+    form,
+    iframe,
+    .nazad-na-vrh {
+        display: none;
+    }
+
+    body {
+        background-color: var(--boja-bijela);
+        color: var(--boja-teksta);
+    }
+
+    main {
+        width: 100%;
+        margin: 0;
+    }
+
+    .uvod,
+    .uvod-stranice,
+    .predstavljanje,
+    .raspored,
+    .kontakt-sekcija,
+    .lokacija-sekcija,
+    .blog-clanak,
+    .kartica-projekta {
+        box-shadow: none;
+        border: 1px solid var(--boja-ivice);
+    }
 }
